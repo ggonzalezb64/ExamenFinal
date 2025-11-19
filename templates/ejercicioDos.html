@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de Sesión</title>
+    <link rel="stylesheet" type="text/css" href="/static/css/estilos.css">
+</head>
+<body>
+    <div class="form-container-ejercicios">
+        <h2>Inicio de sesión</h2>
+        <form method="post" action="/ejercicioDos">
+            <label for="tNombre">Ingresa tu nombre</label><br>
+            <input type="text" id="tNombre" name="tNombre"><br>
+            <br>
+            <label for="tPass">Ingresa tu contraseña</label><br>
+            <input type="text" id="tPass" name="tPass"><br>
+            <br>
+
+            <input type="submit" value="Verificar">
+            <br><br>
+            {% if conclusion %}
+                <p>{{conclusion}}</p>
+                <br>
+            {% endif %}
+            <a href="/" class="button">Volver</a>
+
+        </form>
+    </div>
+</body>
+</html>

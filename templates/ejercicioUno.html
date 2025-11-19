@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Notas</title>
+    <link rel="stylesheet" type="text/css" href="/static/css/estilos.css">
+</head>
+<body>
+    <div class="form-container-ejercicios">
+        <h2>Cálculo de compras</h2>
+        <br>
+        <form method="post" action="/ejercicioUno">
+            <label for="tNombre">Ingresa tu nombre</label><br>
+            <input type="text" id="tNombre" name="tNombre"><br>
+            <br>
+            <label for="tEdad">Ingresa tu edad</label><br>
+            <input type="text" id="tEdad" name="tEdad"><br>
+            <br>
+            <label for="tTarros">Ingresa la cantidad de tarros a comprar</label><br>
+            <input type="text" id="tTarros" name="tTarros"><br>
+            <br>
+
+            <input type="submit" value="Calcular">
+            <br><br>
+            {% if total %}
+                <p>Nombre del cliente: {{cliente}}</p>
+                <p>Total sin descuento: &dollar;{{total}}</p>
+                <p>El descuento es: &dollar;{{descuento}}</p>
+                <p>El total a pagar es de: &dollar;{{aPagar}}</p>
+            {% endif %}
+            {% if error %}
+                <p>{{error}}</p>
+            {% endif %}
+
+            <br><br>
+            <a href="/" class="button">Volver</a>
+
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      /*'background-color: #f4f6f8;*/
+      background-color: #b2ffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+     #btnEjercicio1 {
+      background-color: #8E44AD;
+      text-decoration: none;
+      color: white;
+      border: none;
+      padding: 24px 24px;
+      margin: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    #btnEjercicio1:hover {
+      background-color: #663399;
+    }
+
+    #btnEjercicio2 {
+      background-color: #00FF00;
+      text-decoration: none;
+      color: white;
+      border: none;
+      padding: 24px 24px;
+      margin: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    #btnEjercicio2:hover {
+      background-color: #32CD32;
+    }
+    .form-container-index{
+      background-color: #ffffff;
+      padding: 50px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .form-container-index h2 {
+      margin-bottom: 40px;
+      color: #333;
+    }
+
+    .form-container-ejercicios {
+      text-align: center;
+      background-color: #ffffff;
+      padding: 30px 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    .form-container-ejercicios h2 {
+      font-family: "Arial Rounded MT", Arial, sans-serif;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .form-container-ejercicios label {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .form-container-ejercicios a {
+      background-color: #0078d4;
+      text-decoration: none;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      margin: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    .form-container-ejercicios a:hover {
+      background-color: #005fa3;
+    }
+
+    .form-container-ejercicios input[type="text"]{
+         width: 400px;
+         margin: 15px;
+         padding: 10px 10px;
+         border-radius: 5px;
+         text-align: left;
+         font-size: 17px;
+    }
+
+   .form-container-ejercicios input[type="submit"] {
+      background-color: #0078d4;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      margin: 10px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+   }
+   .form-container-ejercicios input[type="submit"]:hover {
+      background-color: #005fa3;
+   }
+   .form-container-ejercicios p {
+      text-align: left;
+   }
